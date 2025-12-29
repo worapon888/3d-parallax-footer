@@ -1,0 +1,35 @@
+{
+  "name": "codegrid-3d-parallax-footer",
+  "version": "1.0.0",
+  "description": "3D parallax footer interaction built with GSAP, Lenis, Three.js, and Vite.",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node -e \"if (process.platform!=='win32'){require('child_process').execSync('chmod +x node_modules/.bin/*',{stdio:'inherit'})}\"",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "host": "vite --host"
+  },
+  "keywords": [
+    "vite",
+    "gsap",
+    "lenis",
+    "threejs",
+    "parallax",
+    "3d",
+    "codegrid"
+  ],
+  "author": "Worapon Jintajirakul",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "lenis": "^1.3.16",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
